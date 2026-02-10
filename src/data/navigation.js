@@ -1,4 +1,5 @@
-import panda from '../assets/images/pandaui.png'
+import panda from '../assets/images/Group-1.png'
+
 
 export const headerData = {
   smallText: 'Member of The MONA Corp',
