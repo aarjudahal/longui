@@ -21,13 +21,13 @@ import mouse from "../assets/images/Group 1.png";
 import { PiPaperPlaneTiltLight } from "react-icons/pi";
 import { TbPlaneInflight } from "react-icons/tb";
 import { IoIosArrowRoundForward } from "react-icons/io";
-import truck1 from "../assets/images/truck1.png";
+import truck1 from "../assets/images/box-truck-isolated-background - Edited.png"
 import container from "../assets/images/Rectangle 88.png";
 import ship from "../assets/images/Rectangle 91.png";
 
 const Home = () => (
   <>
-    <main className="pt-[100px] ">
+    <main className="relative pt-[100px] ">
       <section className="relative w-full bg-red-900">
         <img
           src={truck}
@@ -53,14 +53,16 @@ const Home = () => (
         </div>
       </section>
 
-      <section className="relative ">
-        <img src={skyblue} alt="sky" className="w-full " />
+      <section className="relative w-full ">
+        <img src={skyblue} alt="sky" className="object-cover w-full" />
 
         <div className="absolute -top-5 inset-x-0 flex justify-center">
-          <img src={banner} />
+          <div className="absolute xl:-top-10 lg:-top-6 md:-top-3 sm:-top-2">
+            <img src={banner} className="w-[1800px]"/>
+          </div>
 
-          <div className="absolute -top-6 bg-white py-3 sm:py-6 md:py-8 px-3 sm:px-6  md:px-8 rounded mx-5 md:mx-8 ">
-            <div className="flex justify-between rounded items-center gap-10 sm:gap-40 md:gap-0   ">
+          <div className="absolute -top-6 bg-white py-3 sm:py-6 md:py-10 md:pb-15 px-3 sm:px-6  md:px-8 rounded mx-5 md:mx-8 ">
+            <div className="flex justify-between rounded items-center gap-10  sm:gap-40 md:gap-0 xl:gap-152 ">
               <h1 className=" font-semibold text-orange-400 text-[16px] sm:text-[19px] md:text-2xl ">
                 Booking & Tracking
               </h1>
@@ -123,159 +125,75 @@ const Home = () => (
               </div>
             </form>
           </div>
-          <div className="absolute top-95 md:top-65  lg:max-w-5xl rounded mx-5 md:mx-8 mt-6 md:mt-2 ">
+          <div className="absolute top-95 md:top-65  md:max-w-5xl lg:max-w-6xl xl:max-w-7xl rounded mx-5 md:mx-9 lg:mx-10 sm:mt-8 md:mt-6 lg:mt-8">
             <img src={banner2} className="" />
-          
           </div>
 
-
-
- <div className="absolute top-170 sm:left-20 md:left-10 lg:left-30 max-w-2xl md:max-w-3xl lg:md-max-4xl lg:pt-6 bg-red-500">
-    <div className="flex items-center gap-4 mb-4">
-      <img src={pandaui}/>
-      <h2 className="text-3xl md:text-4xl font-bold text-orange-500">
-        Introduction The MONA
-      </h2>
-    </div>
-  
-    <div className="space-y-5 text-gray-600 text-sm md:text-base pl-20 pr-50">
-      <p>
-        ITL Logistics is a big BU of Indo-Trans Logistics Corporation and
-        ITL Logistics to tap into Vietnam’s fast growing market and increasing
-        needs for integrated logistics solutions.
-      </p>
-
-      <p>
-        ITL Logistics combines the expertise and experience that both have
-        built up over many years in South East Asia to offer integrated
-        logistics solutions and strategic value to our clients.
-      </p>
-
-      <p>
-        ITL Logistics is one of the market leaders in Integrated Logistics
-        Service, delivering high quality services to satisfy clients’ complex
-        logistics needs to grow your business.
-      </p>
-    </div>
-
-   
-    <div className="mt-8 pl-20">
-      <button className="bg-orange-500 hover:bg-orange-600 text-white font-medium px-6 py-2 rounded-full   flex items-center gap-2">
-        See detail
-        <span>→</span>
-      </button>
-    </div>
-
- 
-
-              {/* <img src={pandaui} />
-              <h1>Introduction The MONA</h1>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio,
-                nulla quia. Excepturi cum, velit, quidem ab eos sapiente iure
-                adipisci ex maxime dolorem sed. Dolores laudantium temporibus
-                ipsa earum dolorum?
-              </p>
+          <div className="relative top-125  sm:top-162 md:top-142 xl:top-170 px-6 lg:mt-20">
+            <div className="w-full max-w-4xl  py-6  rounded-lg">
+              <div className="flex items-center gap-4 mb-4">
+                <img src={pandaui} alt="icon" className="w-10 h-10" />
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-orange-500">
+                  Introduction The MONA
+                </h2>
+              </div>
+              <div className="space-y-5 text-gray-600 text-sm md:text-base">
                 <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio,
-                nulla quia. Excepturi cum, velit, quidem ab eos sapiente iure
-                adipisci ex maxime dolorem sed. Dolores laudantium temporibus
-                ipsa earum dolorum?
-              </p>
-               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio,
-                nulla quia. Excepturi cum, velit, quidem ab eos sapiente iure
-                adipisci ex maxime dolorem sed. Dolores laudantium temporibus
-                ipsa earum dolorum?
-              </p> */}
-              
-            </div>
+                  ITL Logistics is a big BU of Indo-Trans Logistics Corporation
+                  and ITL Logistics to tap into Vietnam's fast growing market
+                  and increasing needs for integrated logistics solutions.
+                </p>
 
-          {/* <div className="absolute top-126 md:top-55 flex items-center justify-center pt-12 w-full ">
-               
-            <div className="relative">
-              <img src={banner2} className=" pl-15  md:max-w-4xl lg:max-w-6xl" />
-              <div className="relative top-5  flex flex-col">
-              <div className="bg-red-600">
-                <div className="flex gap-2 items-center pl-10 bg-blue-500">
-                  <span>
-                    <img src={pandaui} className="w-[40px]" />
-                  </span>
-                  <h1 className="font-bold text-2xl text-amber-500">
-                    Introduction The MONA
-                  </h1>
-                </div>
-                <div className=" flex gap-2 flex-col bg-green-400 pl-6 pr-5 items-center">
-                  <p className="">
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                    Vitae quibusdam doloribus nobis eum corporis sapiente ex
-                    amet accusamus dolorum? Esse dolor 
-                  </p>
-                  <p className="">
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                    Vitae quibusdam doloribus nobis eum corporis sapiente ex
-                  
-                  </p>
-                  <p className="">
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                    Vitae quibusdam doloribus nobis eum corporis sapiente ex
-                    amet accusamus 
-                  </p>
-                </div>
-                <div className="w-[100px] pl-3">
-                  <Button icon={IoIosArrowRoundForward} value="See detail" size className="rounded-full " />
-                </div>
+                <p>
+                  ITL Logistics combines the expertise and experience that both
+                  have built up over many years in South East Asia to offer
+                  integrated logistics solutions and strategic value to our
+                  clients.
+                </p>
+
+                <p>
+                  ITL Logistics is one of the market leaders in Integrated
+                  Logistics Service, delivering high quality services to satisfy
+                  clients, complex logistics needs to grow your business.
+                </p>
               </div>
-              <div className="w-[800px]">
-                <div className="absolute">
-                  <img src={banner1} className="object-cover " />
-                  <div className="relative -top-10">
-                    <img src={banner} />
-                    <div className="absolute top-5">
-                      <img src={lineStripes} className="" />
-                    </div>
-                    <div className=" absolute h-[300px] w-[400px] -top-50 -right-20 ">
-                      <img src={truck1} className="h-[400px] w-[600px]" />
-                    </div>
-                    <div className="flex flex-col items-center pt-14 gap-3">
-                      <img src={pandaui} className="w-[60px]" />
-                      <img src={service} className="" />
-                      <img src={paragraph} />
-                    </div>
-                    <div className="max-w-8xl mx-auto">
-                      <div className="grid grid-cols-3 gap-4 pt-12 ">
-                        <Card title="shipping" images={container} />
-                        <Card title="shipping" images={ship} />
-                        <Card title="shipping" images={container} />
-                        <Card title="shipping" images={ship} />
-                        <Card title="shipping" images={ship} />
-                        <Card title="shipping" images={container} />
-                      </div>
-                    </div>
-                    <div className="pt-10 flex flex-col items-center ">
-                      <div>
-                        <img src={value} />
-                      </div>
-                    </div>
-                  </div>
-                  <div className="grid grid-rows-4">
-                    <img src={two}/>
-                    <MenuCard/>
-                     <MenuCard/>
-                      <MenuCard/>
-                  </div>
-             
-                  <div className="flex items-center gap-2 max-w-6xl bg-amber-800 mx-auto pt-7 ">
-                    <img src={pandaui} />
-                    <p className="font-bold text-orange-400 text-3xl">
-                      Feature News
-                    </p>
-                  </div>
-                </div>
+
+              <div className="mt-8">
+                <button className="bg-orange-500 hover:bg-orange-600 text-white font-medium px-6 py-2 rounded-full flex items-center gap-2">
+                  See detail
+                  <span>→</span>
+                </button>
               </div>
             </div>
-            </div>
-          </div> */}
+          </div>
+          
+    <section className="absolute top-190 w-full overflow-x-hidden mt-50">
+
+  {/* Full width banner */}
+  <img
+    src={banner1}
+    alt="banner"
+    className="w-full object-cover"
+  />
+
+  {/* Truck on right side */}
+  <div className="absolute bottom-0 -right-25 w-[180px] sm:w-[250px] md:w-[350px] lg:w-[500px]">
+    <img
+      src={truck1}
+      alt="truck"
+      className="w-full h-auto object-contain "
+    />
+  </div>
+  <div className=" bg-red-500 ">
+ <img src={banner} className=""/>
+  </div>
+
+</section>
+  <div className="absolute top-500 flex">
+<div><img src={pandaui}/></div>
+<div><img src={service}/></div>
+</div>
+
         </div>
       </section>
     </main>
