@@ -1,203 +1,193 @@
 import React from "react";
 import truck from "../assets/images/Rectangle 73.png";
-import words from "../assets/images/The MONA is a big BU of Indo-Trans Logistics Corporation and ITL Logistics to tap into Vietnam’s fast growing market and increasing needs for integrated logistics solutions..png";
 import welcome from "../assets/images/Welcome to The MONA.png";
+import words from "../assets/images/The MONA is a big BU of Indo-Trans Logistics Corporation and ITL Logistics to tap into Vietnam’s fast growing market and increasing needs for integrated logistics solutions..png";
 import banner from "../assets/images/Rectangle 101.png";
-import skyblue from "../assets/images/Sky 1.png";
 import banner2 from "../assets/images/Banner_ 2 - Edited.png";
+import skyblue from "../assets/images/Sky 1.png";
 import pandaui from "../assets/images/Group.png";
 import banner1 from "../assets/images/Banner intro 1.png";
-import Button from "../components/Button";
-import lineStripes from "../assets/images/Line 22 (Stroke).png";
-import service from "../assets/images/Service The MONA.png";
+import truck1 from "../assets/images/box-truck-isolated-background - Edited.png";
 import paragraph from "../assets/images/The MONA is a big BU of Indo-Trans Logistics Corporation and ITL Logistics to tap into Vietnam’s fast growing market.png";
-import Card from "../components/Card";
-import demo from "../assets/images/Rectangle 86.png";
-import value from "../assets/images/Group 4.png";
-import ColoredCards from "../components/ColoredCard";
-import two from "../assets/images/02.png";
-import MenuCard from "../components/MenuCard";
 import mouse from "../assets/images/Group 1.png";
+import Button from "../components/Button";
+import line from "../assets/images/Line 22 (Stroke).png";
 import { PiPaperPlaneTiltLight } from "react-icons/pi";
 import { TbPlaneInflight } from "react-icons/tb";
-import { IoIosArrowRoundForward } from "react-icons/io";
-import truck1 from "../assets/images/box-truck-isolated-background - Edited.png"
-import container from "../assets/images/Rectangle 88.png";
-import ship from "../assets/images/Rectangle 91.png";
+import Card from "../components/Card";
+import image1 from "../assets/images/Rectangle 87 - Edited.png"
+import image2 from "../assets/images/Rectangle  88- Edited.png"
+import image3 from "../assets/images/Rectangle 89 - Edited.png"
+import image4 from "../assets/images/Rectangle 90 - Edited.png"
+import image5 from "../assets/images/Rectangle 91- Edited.png"
+import image6 from  "../assets/images/Rectangle 92 - Edited.png"
 
-const Home = () => (
-  <>
-    <main className="relative pt-[100px] ">
-      <section className="relative w-full bg-red-900">
+const Home = () => {
+  return (
+    <main className="pt-[100px] overflow-x-hidden">
+      {/* ================= HERO SECTION ================= */}
+      <section className="relative w-full">
         <img
           src={truck}
           alt="truck"
-          className="w-[700px] sm:w-[760px] md:w-full h-[45vh] sm:h-[50vh] md:h-[70vh] lg:h-[80vh] object-cover"
+          className="w-full h-[60vh] md:h-[70vh] lg:h-[80vh] object-cover"
         />
-        <div className="absolute inset-0 flex flex-col items-center top-8 sm:top-8 md:top-12  text-center gap-4 md:gap-7">
-          <img
-            src={welcome}
-            alt="welcome"
-            className="w-[300px] sm:w-[320px] md:w-[500px] lg:w-[600px]"
-          />
-          <img
-            src={words}
-            alt="words"
-            className="w-[280px] sm:w-[300px] md:w-[450px]"
-          />
-          <img
-            src={mouse}
-            alt="mouse"
-            className="w-[40px] sm:w-[45px] md:w-[65px] sm:mt-2 "
-          />
+
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-center gap-4 px-4">
+          <img src={welcome} alt="welcome" className="w-[250px] md:w-[450px]" />
+          <img src={words} alt="words" className="w-[250px] md:w-[400px]" />
+          <img src={mouse} alt="mouse" className="w-[40px] md:w-[60px]" />
         </div>
       </section>
 
-      <section className="relative w-full ">
-        <img src={skyblue} alt="sky" className="object-cover w-full" />
+      {/* ================= BOOKING SECTION ================= */}
+      <section className="relative bg-green-600 ">
+        <img src={skyblue} className="" />
+        <div className="w-full absolute -top-5 sm:-top-6 md:-top-9 lg:-top-12">
+          {/* Background Banner */}
+          <img src={banner} alt="banner" className="" />
+        </div>
+        <div className="absolute -top-20 inset-x-0">
+          {/* white input form */}
+          <div className="max-w-6xl mx-auto   px-6 ">
+            <div className="relative bg-white rounded-lg shadow-xl p-6 md:p-10">
+              <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+                <h1 className="text-xl md:text-2xl font-semibold text-orange-500">
+                  Booking & Tracking
+                </h1>
 
-        <div className="absolute -top-5 inset-x-0 flex justify-center">
-          <div className="absolute xl:-top-10 lg:-top-6 md:-top-3 sm:-top-2">
-            <img src={banner} className="w-[1800px]"/>
-          </div>
-
-          <div className="absolute -top-6 bg-white py-3 sm:py-6 md:py-10 md:pb-15 px-3 sm:px-6  md:px-8 rounded mx-5 md:mx-8 ">
-            <div className="flex justify-between rounded items-center gap-10  sm:gap-40 md:gap-0 xl:gap-152 ">
-              <h1 className=" font-semibold text-orange-400 text-[16px] sm:text-[19px] md:text-2xl ">
-                Booking & Tracking
-              </h1>
-              <div className="flex gap-2 md:gap-6 text-[10px] sm:text-sm md:text-md lg:text-[16px]">
-                <span className=" text-orange-400 font-semibold flex gap-1 ">
-                  <span className="mt-1">
+                <div className="flex gap-4 text-sm md:text-base">
+                  <span className="flex items-center gap-1 text-orange-500 font-semibold">
                     <PiPaperPlaneTiltLight />
+                    Send shipment
                   </span>
-                  Send a shipment
-                </span>
-                <span className="text-gray-200">|</span>
-                <span className="text-gray-400  flex gap-1">
-                  <span className="mt-1">
+                  <span className="text-gray-300">|</span>
+                  <span className="flex items-center gap-1 text-gray-500">
                     <TbPlaneInflight />
+                    Track item
                   </span>
-                  Track item
-                </span>
+                </div>
               </div>
-            </div>
-            <hr className="text-gray-200 mt-2 md:mt-9 " />
-            <form className="pt-1 md:pt-4 grid md:grid-cols-5 gap-2 md:gap-4">
-              <div className="flex flex-col md:gap-1">
-                <span className="font-semibold md:font-bold">Name</span>
-                <input
-                  placeholder="First Name"
-                  type="text"
-                  className="border rounded border-gray-300 h-8 sm:h-9 md:h-10 "
-                />
-              </div>
-              <div className="flex flex-col md:gap-1">
-                <span className="font-semibold md:font-bold">Email</span>
-                <input
-                  placeholder="Email"
-                  type="email"
-                  className="border rounded border-gray-300 h-8 sm:h-9 md:h-10 text-sm md:text-base"
-                />
-              </div>
-              <div className="flex flex-col md:gap-1">
-                <span className="font-semibold md:font-bold">Mobile</span>
-                <input
-                  placeholder="Mobile"
-                  type="number"
-                  className="border rounded border-gray-300 h-8 sm:h-9 md:h-10 text-sm md:text-base"
-                />
-              </div>
-              <div className="flex flex-col md:gap-1">
-                <span className="font-semibold md:font-bold">Description</span>
-                <input
-                  placeholder="Note"
-                  type="text"
-                  className="border rounded border-gray-300 h-8 sm:h-9 md:h-10 text-sm md:text-base"
-                />
-              </div>
-              <div className="flex flex-col pt-2 md:pt-7 ">
-                <Button
-                  value="SUBMIT"
-                  icon={PiPaperPlaneTiltLight}
-                  className="h-[40px]"
-                />
-              </div>
-            </form>
-          </div>
-          <div className="absolute top-95 md:top-65  md:max-w-5xl lg:max-w-6xl xl:max-w-7xl rounded mx-5 md:mx-9 lg:mx-10 sm:mt-8 md:mt-6 lg:mt-8">
-            <img src={banner2} className="" />
-          </div>
 
-          <div className="relative top-125  sm:top-162 md:top-142 xl:top-170 px-6 lg:mt-20">
-            <div className="w-full max-w-4xl  py-6  rounded-lg">
-              <div className="flex items-center gap-4 mb-4">
+              <hr className="my-6 text-gray-300" />
+
+              <form className="grid md:grid-cols-5 gap-4 ">
+                <div className="flex flex-col gap-2">
+                  <span className="font-bold">Name</span>
+                  <input placeholder="Name" className="border rounded p-2" />
+                </div>
+                <div className="flex flex-col gap-2">
+                  <span className="font-bold">Email</span>
+                  <input
+                    placeholder="Email"
+                    type="email"
+                    className="border rounded p-2"
+                  />
+                </div>
+                <div className="flex flex-col gap-2">
+                  <span className="font-bold">Mobile</span>
+                  <input
+                    placeholder="Mobile"
+                    type="number"
+                    className="border rounded p-2"
+                  />
+                </div>
+                <div className="flex flex-col gap-2">
+                  <span className="font-bold">Description</span>
+                  <input
+                    placeholder="Description"
+                    className="border rounded p-2"
+                  />
+                </div>
+
+                <div className="pt-8">
+                  <Button
+                    value="SUBMIT"
+                    icon={PiPaperPlaneTiltLight}
+                    className="h-[42px] py-5 rounded-b-full rounded-t-full"
+                  />
+                </div>
+              </form>
+            </div>
+            <div className=" rounded-lg relative top-12">
+              <img src={banner2} />
+            </div>
+            <div className="relative top-20 sm:top-20 md:top-25 lg:top-30  max-w-4xl mx-auto text-center md:text-left">
+              <div className="flex items-center justify-center md:justify-start gap-3 mb-6">
                 <img src={pandaui} alt="icon" className="w-10 h-10" />
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-orange-500">
+                <h2 className="text-2xl md:text-4xl font-bold text-orange-500">
                   Introduction The MONA
                 </h2>
               </div>
-              <div className="space-y-5 text-gray-600 text-sm md:text-base">
-                <p>
-                  ITL Logistics is a big BU of Indo-Trans Logistics Corporation
-                  and ITL Logistics to tap into Vietnam's fast growing market
-                  and increasing needs for integrated logistics solutions.
-                </p>
 
-                <p>
-                  ITL Logistics combines the expertise and experience that both
-                  have built up over many years in South East Asia to offer
-                  integrated logistics solutions and strategic value to our
-                  clients.
-                </p>
+              <p className="text-gray-600 mb-4">
+                ITL Logistics is a big BU of Indo-Trans Logistics Corporation
+                and ITL Logistics to tap into Vietnam's fast growing market and
+                increasing needs for integrated logistics solutions.
+              </p>
 
-                <p>
-                  ITL Logistics is one of the market leaders in Integrated
-                  Logistics Service, delivering high quality services to satisfy
-                  clients, complex logistics needs to grow your business.
-                </p>
-              </div>
+              <p className="text-gray-600 mb-4">
+                ITL Logistics combines the expertise and experience that both
+                have built up over many years in South East Asia to offer
+                integrated logistics solutions.
+              </p>
 
-              <div className="mt-8">
-                <button className="bg-orange-500 hover:bg-orange-600 text-white font-medium px-6 py-2 rounded-full flex items-center gap-2">
-                  See detail
-                  <span>→</span>
-                </button>
-              </div>
+              <p className="text-gray-600 mb-6">
+                ITL Logistics is one of the market leaders in Integrated
+                Logistics Service.
+              </p>
+
+              <Button
+                value="SUBMIT"
+                icon={PiPaperPlaneTiltLight}
+                className=""
+              />
             </div>
           </div>
-          
-    <section className="absolute top-190 w-full overflow-x-hidden mt-50">
+          {/* orange banner,line and truck */}
+          <section className="relative top-25 ">
+            <img src={banner1} />
+            <div className="absolute bottom-0">
+              <img src={banner} />
+            </div>
+            <div className="absolute bottom-1 md:bottom-3">
+              <img src={line} />
+            </div>
 
-  {/* Full width banner */}
-  <img
-    src={banner1}
-    alt="banner"
-    className="w-full object-cover"
-  />
-
-  {/* Truck on right side */}
-  <div className="absolute bottom-0 -right-25 w-[180px] sm:w-[250px] md:w-[350px] lg:w-[500px]">
-    <img
-      src={truck1}
-      alt="truck"
-      className="w-full h-auto object-contain "
-    />
-  </div>
-  <div className=" bg-red-500 ">
- <img src={banner} className=""/>
-  </div>
-
-</section>
-  <div className="absolute top-500 flex">
-<div><img src={pandaui}/></div>
-<div><img src={service}/></div>
+            <div className="absolute -bottom-12 -right-16 sm:w-[310px] md:w-[350px] lg:w-[400px] xl:w-[430px] z-10">
+              <img
+                src={truck1}
+                alt="truck"
+                className="hidden sm:block object-contain"
+              />
+            </div>
+            
+          </section>
+            <section className="relative top-35 px-4 bg-white text-center">
+        <img src={pandaui} alt="icon" className="w-10 mx-auto mb-4" />
+        <h1 className="text-3xl font-bold text-orange-500 mb-4">
+          Service The MONA
+        </h1>
+        <div className="max-w-2xl mx-auto">
+          <img src={paragraph} alt="paragraph" className="mx-auto" />
+        </div>
+        {/* cards image six */}
+        <div className="mt-12 grid md:grid-cols-3 items-center gap-6 px-6 lg:px-10">
+ <Card images={image1} title="Inland TransPortation"/>
+ <Card images={image2} title="Domestic Rail"/> 
+    <Card images={image3} title="Cold Chain"/>
+  <Card images={image4} title="WareHouse Management"/>
+   <Card images={image5} title="Cross Border Transportation"/> 
+   <Card images={image6} title="Domestic Sea"/>
+   
 </div>
-
+      </section>
         </div>
       </section>
+
+
     </main>
-  </>
-);
+  );
+};
 
 export default Home;
