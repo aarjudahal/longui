@@ -1,5 +1,7 @@
 import panda from '../assets/images/Group-1.png'
-
+import image1 from '../assets/images/image1.jpeg';
+import image2 from '../assets/images/image2.jpeg';
+import image3 from '../assets/images/image3.jpeg';
 
 export const headerData = {
   smallText: 'Member of The MONA Corp',
@@ -71,6 +73,142 @@ export const footerData = {
   brandName: 'MONA.Media / Website',
 }
 
+// News articles data
+export const newsArticles = [
+  {
+    id: 1,
+    title: "Cargo handbook, when alone to explore the world without worrying about lost",
+    category: "Air Cargo, Trucking",
+    date: "August, 30, 2023",
+    image: "/images/plane-runway.png",
+    featured: true
+  },
+  {
+    id: 2,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/green-truck.png"
+  },
+  {
+    id: 3,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/air-transat-2.png"
+  },
+  {
+    id: 4,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/green-truck.png"
+  },
+  {
+    id: 5,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/air-transat-2.png"
+  },
+  {
+    id: 6,
+    title: "Cargo handbook, when alone to explore the world without worrying about lost",
+    category: "Air Cargo, Trucking",
+    date: "August, 30, 2023",
+    image: "/images/plane-runway.png"
+  },
+  {
+    id: 7,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/green-truck.png"
+  },
+  {
+    id: 8,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/air-transat-2.png"
+  },
+  {
+    id: 9,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/green-truck.png"
+  },
+  {
+    id: 10,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/air-transat-2.png"
+  },
+  {
+    id: 11,
+    title: "Cargo handbook, when alone to explore the world without worrying about lost",
+    category: "Air Cargo, Trucking",
+    date: "August, 30, 2023",
+    image: "/images/plane-runway.png"
+  },
+  {
+    id: 12,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/green-truck.png"
+  },
+  {
+    id: 13,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/air-transat-2.png"
+  },
+  {
+    id: 14,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/green-truck.png"
+  },
+  {
+    id: 15,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "/images/air-transat-2.png"
+  },
+]
+
+// Recent posts data
+export const recentPosts = [
+  {
+    title: "TM celebrates 40 years...",
+    date: "October 9, 2015",
+    image: image1
+  },
+  {
+    title: "TM to exhibit at Logistics...",
+    date: "September 17, 2015",
+    image: image2
+  },
+  {
+    title: "Prepare for black friday...",
+    date: "September 16, 2015",
+    image: image3
+  },
+]
+
+// Categories data
+export const categories = [
+  { name: "Courier", count: 12, active: true },
+  { name: "Road", count: 8, active: false },
+  { name: "Transport", count: 15, active: false },
+  { name: "Cargo", count: 6, active: false },
+]
 export default {
   headerData,
   navbarData,

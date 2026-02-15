@@ -1,6 +1,6 @@
-import React from 'react'
 import { Phone, Mail, Clock, User } from 'lucide-react'
 import { headerData } from '../data/navigation'
+import Navbar from './Navbar'
 
 export default function Header({ data = headerData }) {
   const { smallText, hours, hotline, supportEmail } = data
@@ -50,6 +50,7 @@ export default function Header({ data = headerData }) {
           </div>
         </div>
       </div>
+      <Navbar data={data.navbarData} />
     </div>
   )
 }

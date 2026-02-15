@@ -1,8 +1,8 @@
-import React, { useState } from 'react'
-import { useLocation } from 'react-router-dom'
-import { Menu, X, Phone } from 'lucide-react'
-import { navbarData } from '../data/navigation'
-import bluepart from '../assets/images/nav2.png'
+import React, { useState } from "react"
+import { useLocation } from "react-router-dom"
+import { Menu, X } from "lucide-react"
+import { navbarData } from "../data/navigation"
+import bluepart from "../assets/images/nav2.png"
 
 export default function Navbar({ data = navbarData }) {
   const { logo, brandSubtitle, links, cta } = data
@@ -10,95 +10,111 @@ export default function Navbar({ data = navbarData }) {
   const location = useLocation()
 
   return (
-    <nav className="fixed left-0 right-0 bg-white shadow-md z-40" style={{ top: '40px' }}>
-      <div className="max-w-7xl mx-auto h-15">
-        <div className="flex items-center justify-between px-2 sm:px-4 lg:px-8 py-1 sm:py-2">
-          {/* LEFT: Logo + Brand */}
-          <div className="flex items-center gap-1 sm:gap-3">
-            {logo && (
-              <img src={logo} alt="logo" className="h-8 sm:h-10 lg:h-12 w-auto" />
-            )}
-            <div className="hidden sm:block">
-              <p className="font-bold text-xs sm:text-sm lg:text-base">
-                <span className="text-gray-900">MONA</span>
-                <span className="text-purple-600">.Media</span>
-              </p>
-              <p className="text-xs text-gray-500 truncate">
-                {brandSubtitle}
-              </p>
-            </div>
-          </div>
+    <nav className="flex max-w-[2000px] bg-white shadow-md  mx-auto relative">
+      
+      {/* MAIN NAVBAR */}
+      <div className="grid grid-cols-3 w-full items-center mx-auto h-15 ">
+       <LeftSection logo={logo} brandSubtitle={brandSubtitle} />
+       <MiddleSection links={links}/>
+       <RightSection />
+        <button
+          onClick={() => setMenuOpen(!menuOpen)}
+          className="md:hidden p-4 ml-auto"
+          aria-label="Toggle menu"
+        >
+          {menuOpen ? (
+            <X size={24} className="text-gray-700" />
+          ) : (
+            <Menu size={24} className="text-gray-700" />
+          )}
+        </button>
+      </div>
 
-          {/* CENTER: Menu Links (Hidden on mobile, Visible on md+) */}
-          <nav className="hidden md:flex items-center gap-3 lg:gap-8">
+      {/* MOBILE MENU */}
+      {menuOpen && (
+       <MobileMenu links={links} cta={cta} location={location} setMenuOpen={setMenuOpen} />
+      )}
+    </nav>
+  )
+}
+
+const LeftSection=({ logo, brandSubtitle }) => {
+  return (
+ <div className="flex gap-3 w-full px-4 ml-10">
+          {logo && (
+            <img
+              src={logo}
+              alt="logo"
+              className="h-8 sm:h-10 lg:h-12 w-auto"
+            />
+          )}
+          <div className="hidden sm:block">
+            <p className="font-bold text-sm">
+              <span className="text-gray-900">MONA</span>
+              <span className="text-purple-600">.Media</span>
+            </p>
+            <p className="text-xs text-gray-500">
+              {brandSubtitle}
+            </p>
+          </div>
+        </div>
+      )}
+const MobileMenu = ({ links, cta, location, setMenuOpen }) =>{
+return(
+<div className="md:hidden  border-t absolute w-full z-50">
+          <div className="px-4 py-4 space-y-3">
             {links.map((link, i) => (
               <a
                 key={i}
                 href={link.href}
-                className={`text-xs sm:text-sm lg:text-base font-normal transition-colors ${
+                className={`block text-sm ${
                   location.pathname === link.href
-                    ? 'text-yellow-500'
-                    : 'text-gray-600'
+                    ? "text-yellow-500"
+                    : "text-gray-700"
                 }`}
+                onClick={() => setMenuOpen(false)}
               >
                 {link.label}
               </a>
             ))}
-          </nav>
 
-          {/* RIGHT: Blue image + Hamburger Menu Button */}
-          <div className="flex items-center gap-2">
-            {/* Blue banner (Desktop only) */}
-            <div className="hidden md:block">
-              <img src={bluepart} alt="bluepart" className="h-[53px] w-auto" />
-            </div>
-
-            {/* Hamburger Menu Button (Mobile) */}
-            <button
-              onClick={() => setMenuOpen(!menuOpen)}
-              className="md:hidden flex items-center justify-center p-2"
-              aria-label="Toggle menu"
+            <a
+              href={cta.href}
+              className="block text-center bg-blue-700 text-white text-sm py-2 rounded"
+              onClick={() => setMenuOpen(false)}
             >
-              {menuOpen ? (
-                <X size={24} className="text-gray-700" />
-              ) : (
-                <Menu size={24} className="text-gray-700" />
-              )}
-            </button>
+              {cta.label}
+            </a>
           </div>
         </div>
-      </div>
-      
-
-        {/* Mobile Menu */}
-        {menuOpen && (
-          <div className="md:hidden border-t border-gray-200 bg-gray-50 absolute top-full left-0 right-0 z-50 max-h-96 overflow-y-auto">
-            <div className="px-3 sm:px-4 py-3 space-y-2">
-              {links.map((link, i) => (
-                <a
-                  key={i}
-                  href={link.href}
-                  className={`block text-sm font-normal py-2 transition-colors ${
-                    location.pathname === link.href
-                      ? 'text-yellow-500'
-                      : 'text-gray-700'
-                  }`}
-                  onClick={() => setMenuOpen(false)}
-                >
-                  {link.label}
-                </a>
-              ))}
-              <a
-                href={cta.href}
-                className="block mt-2 text-center bg-blue-700 text-white text-xs py-2 rounded font-normal"
-                onClick={() => setMenuOpen(false)}
-              >
-                {cta.label}
-              </a>
-            </div>
-          </div>
-        )}
-      
-    </nav>
+)
+} 
+const MiddleSection=({ links }) => {
+  return (
+     <div className="hidden w-full md:flex items-center gap-10  ">
+          {links.map((link, i) => (
+            <a
+              key={i}
+              href={link.href}
+              className={`text-sm font-normal transition-colors ${
+                location.pathname === link.href
+                  ? "text-yellow-500"
+                  : "text-gray-700"
+              }`}
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
   )
 }
+const RightSection=() => {
+  return (
+     <div className=" hidden md:block flex-1">
+          <img
+            src={bluepart}
+            alt="bluepart"
+            className="h-[60px] w-full object-cover"
+          />
+        </div>
+    )}

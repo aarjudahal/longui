@@ -1,6 +1,7 @@
 import React from 'react'
 import { Mail, MapPin, Phone, Youtube, Linkedin, Facebook, Music } from 'lucide-react'
 import { footerData } from '../data/navigation'
+import Layout from '../layout/Layout'
 
 export default function Footer({ data = footerData }) {
   const { contactUs, aboutUs, news, service, socialMedia, copyright, brandName } = data
@@ -16,9 +17,10 @@ export default function Footer({ data = footerData }) {
   }
 
   return (
-    <footer className="fixed bottom-0 left-0 right-0 bg-orange-400 text-white z-40 max-h-96 overflow-y-auto">
+    <footer className="bottom-0 left-0 right-0 bg-orange-400 text-white max-h-96 overflow-y-auto">
       {/* Main Footer Content */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <Layout>
+       <div className="w-full  px-4 sm:px-6 lg:px-8 py-12 ">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
           {/* Contact Us Section */}
           <div>
@@ -111,6 +113,8 @@ export default function Footer({ data = footerData }) {
           </div>
         </div>
       </div>
+      </Layout>
+     
 
       {/* Copyright Section */}
       <div className="bg-orange-300 text-center py-4 text-sm">
