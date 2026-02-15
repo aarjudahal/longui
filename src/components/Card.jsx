@@ -54,34 +54,17 @@ const Card = ({
 
   // Product Card
   return (
-    <Link
-      to={`/product/${slug}`}
-      className={`group block w-full max-w-xs mx-auto bg-white overflow-hidden hover:shadow-xl transition-all duration-300 ${className}`}
-    >
-      <div className="relative w-full aspect-square bg-gray-100 overflow-hidden">
-        <img
-          src={imageUrl}
-          alt={title}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-        />
-      </div>
+    <div className="relative w-full">
+      <img src={images} alt={title} className="w-full h-auto object-cover" />
 
-      <div className="text-center px-4 py-5 flex flex-col gap-2">
-        <div className="flex justify-center gap-1 mb-1">
-          <Star count={rating} />
-        </div>
+      <div className="absolute bottom-0  w-full">
+        <img src={orange} className="w-full" />
 
-        <h6 className="font-semibold text-base text-gray-900 group-hover:text-[#c74826] transition-colors line-clamp-2">
+        <span className="absolute inset-0 flex items-center justify-center text-white font-semibold">
           {title}
-        </h6>
-
-        {price !== undefined && (
-          <p className="text-[#c74826] font-medium text-lg">
-            ${typeof price === "number" ? price.toFixed(2) : price}
-          </p>
-        )}
+        </span>
       </div>
-    </Link>
+    </div>
   );
 };
 

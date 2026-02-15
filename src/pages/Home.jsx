@@ -15,16 +15,25 @@ import line from "../assets/images/Line 22 (Stroke).png";
 import { PiPaperPlaneTiltLight } from "react-icons/pi";
 import { TbPlaneInflight } from "react-icons/tb";
 import Card from "../components/Card";
-import image1 from "../assets/images/Rectangle 87 - Edited.png"
-import image2 from "../assets/images/Rectangle  88- Edited.png"
-import image3 from "../assets/images/Rectangle 89 - Edited.png"
-import image4 from "../assets/images/Rectangle 90 - Edited.png"
-import image5 from "../assets/images/Rectangle 91- Edited.png"
-import image6 from  "../assets/images/Rectangle 92 - Edited.png"
-
+import image1 from "../assets/images/Rectangle 87 - Edited.png";
+import image2 from "../assets/images/Rectangle  88- Edited.png";
+import image3 from "../assets/images/Rectangle 89 - Edited.png";
+import image4 from "../assets/images/Rectangle 90 - Edited.png";
+import image5 from "../assets/images/Rectangle 91- Edited.png";
+import image6 from "../assets/images/Rectangle 92 - Edited.png";
+import value from "../assets/images/Group 4.png";
+import MenuCard from "../components/MenuCard";
+import two from "../assets/images/02.png";
+import vector8 from "../assets/images/Vector-8.png";
+import vector1 from "../assets/images/Vector-1.png";
+import vector0 from "../assets/images/vector-0.png"
+import vector3 from "../assets/images/Vector-3.png";
+import vector4 from "../assets/images/Vector-4.png"
+import tier1 from "../assets/images/Tier 1 logistics provider.png"
+import HomeCard from "../components/HomeCard";
 const Home = () => {
   return (
-    <main className="pt-[100px] overflow-x-hidden">
+    <main className="pt-[100px] overflow-x-hidden ">
       {/* ================= HERO SECTION ================= */}
       <section className="relative w-full">
         <img
@@ -41,15 +50,18 @@ const Home = () => {
       </section>
 
       {/* ================= BOOKING SECTION ================= */}
-      <section className="relative bg-green-600 ">
-        <img src={skyblue} className="" />
-        <div className="w-full absolute -top-5 sm:-top-6 md:-top-9 lg:-top-12">
-          {/* Background Banner */}
-          <img src={banner} alt="banner" className="" />
+      <section className="relative  bg-green-600 ">
+        <div className=" ">
+          <img src={skyblue} className="w-full" />
         </div>
-        <div className="absolute -top-20 inset-x-0">
+        <div className="w-full absolute -top-5 sm:-top-6 md:-top-9 lg:-top-13">
+          {/* Background Banner */}
+          <img src={banner} alt="banner" className="w-full" />
+        </div>
+        {/* this div covers upcoming sections */}
+        <div className="absolute -top-20 inset-x-0 ">
           {/* white input form */}
-          <div className="max-w-6xl mx-auto   px-6 ">
+          <div className="max-w-6xl mx-auto  px-6 ">
             <div className="relative bg-white rounded-lg shadow-xl p-6 md:p-10">
               <div className="flex flex-col md:flex-row justify-between items-center gap-4">
                 <h1 className="text-xl md:text-2xl font-semibold text-orange-500">
@@ -146,7 +158,7 @@ const Home = () => {
           </div>
           {/* orange banner,line and truck */}
           <section className="relative top-25 ">
-            <img src={banner1} />
+            <img src={banner1} className="w-full" />
             <div className="absolute bottom-0">
               <img src={banner} />
             </div>
@@ -154,38 +166,43 @@ const Home = () => {
               <img src={line} />
             </div>
 
-            <div className="absolute -bottom-12 -right-16 sm:w-[310px] md:w-[350px] lg:w-[400px] xl:w-[430px] z-10">
+            <div className="absolute -bottom-12 -right-16 sm:w-[310px] md:w-[350px] lg:w-[400px] xl:w-[430px] z-10 ">
               <img
                 src={truck1}
                 alt="truck"
                 className="hidden sm:block object-contain"
               />
             </div>
-            
           </section>
-            <section className="relative top-35 px-4 bg-white text-center">
-        <img src={pandaui} alt="icon" className="w-10 mx-auto mb-4" />
-        <h1 className="text-3xl font-bold text-orange-500 mb-4">
-          Service The MONA
-        </h1>
-        <div className="max-w-2xl mx-auto">
-          <img src={paragraph} alt="paragraph" className="mx-auto" />
+          <section className="relative top-35 px-4  text-center">
+            <img src={pandaui} alt="icon" className="w-10 mx-auto mb-4" />
+            <h1 className="text-3xl font-bold text-orange-500 mb-4">
+              Service The MONA
+            </h1>
+            <div className="max-w-2xl mx-auto">
+              <img src={paragraph} alt="paragraph" className="mx-auto" />
+            </div>
+            {/* cards image six */}
+            <div className="mt-12 grid md:grid-cols-3 items-center gap-6 px-6 lg:px-10">
+              <HomeCard images={image1} title="Inland TransPortation" />
+              <HomeCard images={image2} title="Domestic Rail" />
+              <HomeCard images={image3} title="Cold Chain" />
+              <HomeCard images={image4} title="WareHouse Management" />
+              <HomeCard images={image5} title="Cross Border Transportation" />
+              <HomeCard images={image6} title="Domestic Sea" />
+            </div>
+            <div className="mt-15  max-w-2xl mx-auto px-14 sm:px-10 md:8">
+              <img src={value} className="mx-auto" />
+            </div>
+            <div className="max-w-7xl mx-auto grid md:grid-cols-3  bg-green-500 h-[500px] ">
+              <MenuCard number={two} vector8={vector8} vector1={vector1} vector0={vector0} vector3={vector3} vector4={vector4} tier1={tier1}/>
+              <MenuCard number={two} vector8={vector8} vector1={vector1} vector0={vector0} vector3={vector3} vector4={vector4} tier1={tier1}/>
+              <MenuCard number={two} vector8={vector8} vector1={vector1} vector0={vector0} vector3={vector3} vector4={vector4} tier1={tier1}/>
+            
+            </div>
+          </section>
         </div>
-        {/* cards image six */}
-        <div className="mt-12 grid md:grid-cols-3 items-center gap-6 px-6 lg:px-10">
- <Card images={image1} title="Inland TransPortation"/>
- <Card images={image2} title="Domestic Rail"/> 
-    <Card images={image3} title="Cold Chain"/>
-  <Card images={image4} title="WareHouse Management"/>
-   <Card images={image5} title="Cross Border Transportation"/> 
-   <Card images={image6} title="Domestic Sea"/>
-   
-</div>
       </section>
-        </div>
-      </section>
-
-
     </main>
   );
 };
