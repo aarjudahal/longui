@@ -8,7 +8,7 @@ const Button = forwardRef(
       icon: Icon,
       children,
       onClick,
-      size = "md", // xs | sm | md | lg
+      size = "xs", // xs | sm | md | lg
       variant = "default", // default | primary | secondary | outline | destructive
       fullWidth = true, // controls width
       className = "",
@@ -49,8 +49,8 @@ const Button = forwardRef(
         `}
       >
         <span className="flex items-center justify-center gap-2 leading-none">
+           {Icon && <Icon size={18} />}
           {value || label}
-          {Icon && <Icon size={18} />}
         </span>
         {children}
       </button>
