@@ -18,31 +18,20 @@ export default function News() {
             
             {/* News Grid Area */}
             <div className="lg:col-span-2">
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 auto-rows-fr">
+              <div className="grid-system">
                 {newsArticles.map((article, index) => {
                   const pos = index % 10;
-                  // Featured cards: first and sixth
-                  const colSpan = pos === 0 || pos === 5 ? "col-span-2" : "col-span-1";
-                  const rowSpan = pos === 0 || pos === 5 ? "row-span-2" : "row-span-1";
+                  // Light overlay cards: positions 0, 5, 10, 15, etc. (every 10n)
+                  const isLightOverlay = pos === 0 || pos === 5;
 
                   return (
-                    <div
-                      key={article.id}
-                      className={`${colSpan} ${rowSpan}`}
-                    >
-                      <NewsCard article={article} featured={pos === 0 || pos === 5} />
-                    </div>
+                    <NewsCard 
+                      key={article.id} 
+                      article={article} 
+                      lightOverlay={isLightOverlay} 
+                    />
                   )
                 })}
-              </div>
-
-              {/* Pagination */}
-              <div className="mt-12 flex justify-center gap-2">
-                <button className="px-4 py-2 bg-white border border-gray-200 rounded text-sm hover:bg-gray-50">Previous</button>
-                <button className="px-4 py-2 bg-orange-500 text-white rounded text-sm font-bold">1</button>
-                <button className="px-4 py-2 bg-white border border-gray-200 rounded text-sm">2</button>
-                <button className="px-4 py-2 bg-white border border-gray-200 rounded text-sm">3</button>
-                <button className="px-4 py-2 bg-white border border-gray-200 rounded text-sm">Next</button>
               </div>
             </div>
 
