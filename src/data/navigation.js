@@ -80,7 +80,7 @@ export const newsArticles = [
     title: "Cargo handbook, when alone to explore the world without worrying about lost",
     category: "Air Cargo, Trucking",
     date: "August, 30, 2023",
-    image: "/images/plane-runway.png",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop",
     featured: true
   },
   {
@@ -88,98 +88,133 @@ export const newsArticles = [
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/green-truck.png"
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 3,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/air-transat-2.png"
+    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 4,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/green-truck.png"
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 5,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/air-transat-2.png"
+    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 6,
     title: "Cargo handbook, when alone to explore the world without worrying about lost",
     category: "Air Cargo, Trucking",
     date: "August, 30, 2023",
-    image: "/images/plane-runway.png"
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 7,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/green-truck.png"
+    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 8,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/air-transat-2.png"
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 9,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/green-truck.png"
+    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 10,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/air-transat-2.png"
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 11,
     title: "Cargo handbook, when alone to explore the world without worrying about lost",
     category: "Air Cargo, Trucking",
     date: "August, 30, 2023",
-    image: "/images/plane-runway.png"
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 12,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/green-truck.png"
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 13,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/air-transat-2.png"
+    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 14,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/green-truck.png"
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
   },
   {
     id: 15,
     title: "TM celebrates 40 years, the way we travel",
     category: "Air Cargo, Trucking",
     date: "August 30, 2023",
-    image: "/images/air-transat-2.png"
+    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    id: 16,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    id: 17,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    id: 18,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    id: 19,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    id: 20,
+    title: "TM celebrates 40 years, the way we travel",
+    category: "Air Cargo, Trucking",
+    date: "August 30, 2023",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop"
   },
 ]
 
